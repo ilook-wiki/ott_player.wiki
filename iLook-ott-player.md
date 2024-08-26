@@ -2,7 +2,7 @@
 
 > #### Простое и удобное приложение для проигрывания M3U и M3U8 плейлистов.
 
-- [Как начать пользоваться](https://swiftpackageindex.com/onevcat/kingfisher/master/documentation/kingfisher/gettingstarted)
+- [Как начать пользоваться]
     - [Как установить приложение](https://swiftpackageindex.com/onevcat/kingfisher/master/tutorials/kingfisher/gettingstarteduikit)
     - [Где взять плейлист](https://swiftpackageindex.com/onevcat/kingfisher/master/tutorials/kingfisher/gettingstarteduikit)
     - [Как загрузить плелист](https://swiftpackageindex.com/onevcat/kingfisher/master/tutorials/kingfisher/gettingstartedswiftui)
