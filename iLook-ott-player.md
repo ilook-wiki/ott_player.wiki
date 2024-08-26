@@ -2,9 +2,20 @@
 
 > #### Простое и удобное приложение для проигрывания M3U и M3U8 плейлистов.
 
-- Как начать пользоваться
-    - [Как установить приложение](https://swiftpackageindex.com/onevcat/kingfisher/master/tutorials/kingfisher/gettingstarteduikit)
-    - [Где взять плейлист](https://swiftpackageindex.com/onevcat/kingfisher/master/tutorials/kingfisher/gettingstarteduikit)
-    - [Как загрузить плелист](https://swiftpackageindex.com/onevcat/kingfisher/master/tutorials/kingfisher/gettingstartedswiftui)
-- Частые вопросы
-    - [Как настроить Google Chrome?](https://swiftpackageindex.com/onevcat/kingfisher/master/documentation/kingfisher/commontasks_cache)
+## Как начать пользоваться
+
+* [Как установить приложение](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [Где взять плейлист](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+* [Как загрузить плейлист](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+
+## Частые вопросы
+
+* [Как настроить Google Chrome](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-7.0-Migration-Guide)
+
+## Обратная связь
+
+* [Как связаться с разработчиком](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-7.0-Migration-Guide)
+
+## Поддержка проекта
+
+* [Реквизиты для донатов](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-7.0-Migration-Guide)
