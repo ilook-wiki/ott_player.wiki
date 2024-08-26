@@ -4,18 +4,18 @@
 
 ## Как начать пользоваться
 
-* [Как установить приложение](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [Где взять плейлист](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-* [Как загрузить плейлист](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+### Как установить приложение
+### Где взять плейлист
+### Как загрузить плейлист
 
 ## Частые вопросы
 
-* [Как настроить Google Chrome](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-7.0-Migration-Guide)
+### Как настроить Google Chrome
 
 ## Обратная связь
 
-* [Как связаться с разработчиком](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-7.0-Migration-Guide)
+### Как связаться с разработчиком)
 
 ## Поддержка проекта
 
-* [Реквизиты для донатов](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-7.0-Migration-Guide)
+### Реквизиты для донатов
