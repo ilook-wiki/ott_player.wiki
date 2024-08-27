@@ -6,7 +6,7 @@
 
 ### Как установить приложение
 
-Приложение доступно в [Google play](https://play.google.com/store/apps/details?id=com.overinet.ilook) и [AppStore](https://apps.apple.com/us/app/ilook-ott-player/id1547163047). Кроме этого недавно заработала версия плеера для браузеров, она доступна по адресу [https://player.ilook.su](https://player.ilook.su)
+Приложение доступно в [Google Play](https://play.google.com/store/apps/details?id=com.overinet.ilook) и [App Store](https://apps.apple.com/us/app/ilook-ott-player/id1547163047). Кроме этого недавно заработала версия плеера для браузеров, она доступна по адресу [https://player.ilook.su](https://player.ilook.su)
 
 ### Где взять плейлист
 ### Как загрузить плейлист
