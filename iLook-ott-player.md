@@ -13,7 +13,7 @@
 ### Как настроить Google Chrome
 
 Для проигрывания некоторых плейлистов в браузерной версии плеера потребуется дать разрешение браузеру Chrome использовать http протокол для открытия дополнительного контента, доступного только по этому протоколу. Для этого выполните действия показанные на скриншотах.
-1. Нвжмите на кнопку рядом с адресом сайта и перейдите в настройки текущего сайта. Или попробуйте перейти по [ссылке](chrome://settings/content/siteDetails?site=https%3A%2F%2Fplayer.ilook.su)
+1. Нвжмите на кнопку рядом с адресом сайта и перейдите в настройки текущего сайта.
 
 ![](https://raw.githubusercontent.com/ilook-wiki/ott_player/main/images/insec_screen_1_ru.png)
 
@@ -28,4 +28,12 @@
 
 ## Поддержка проекта
 
+Приложение iLook ott player является абсолютно бесплатным и его разработка держится на чистом энтузиазме. Поэтому любая ваша поддержка дает понимание того, что приложение нужно пользователям и его дальнейшая разработка имеет смысл.
+
 ### Реквизиты для донатов
+
+Bitcoin: 13saKUbneevkes5PpKR2PQHCo2wQgrotLt
+USDT TRC20: TTqhVijh9YMAsRYLHUEVCaSS79ALE2QR2c
+TON: UQBS40uAbbgwISfEwKZrmuCn5NWkUGK3XNwFF1VD3IM0FatJ
+BTC: 13saKUbneevkes5PpKR2PQHCo2wQgrotLt
+Toncoin: UQB0Lth16mbIBnA8y40hC_yGdO70g0JAo-5TqIGdndJ918HC
