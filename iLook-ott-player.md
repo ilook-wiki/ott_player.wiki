@@ -5,8 +5,12 @@
 ## Как начать пользоваться
 
 ### Как установить приложение
+
+Приложение доступно в [Google play](https://play.google.com/store/apps/details?id=com.overinet.ilook) и [AppStore](https://apps.apple.com/us/app/ilook-ott-player/id1547163047). Кроме этого недавно заработала версия плеера для браузеров, она доступна по адресу [https://player.ilook.su](https://player.ilook.su)
+
 ### Где взять плейлист
 ### Как загрузить плейлист
+
 
 ## Частые вопросы
 
@@ -26,6 +30,7 @@
 
 ### Как связаться с разработчиком)
 По любым вопросам связанным с использованием приложения вы можете обращаться по Электронной почте: [info@ilook.su](mailto:info@ilook.su?subject=iLook%20player) или Skype: [overinet](skype:overinet)
+
 
 ## Поддержка проекта
 
