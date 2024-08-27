@@ -11,6 +11,8 @@
 ## Частые вопросы
 
 ### Как настроить Google Chrome
+![](https://raw.githubusercontent.com/ilook-wiki/ott_player/main/images/insec_screen_1_ru.png)
+![](https://raw.githubusercontent.com/ilook-wiki/ott_player/main/images/insec_screen_1_ru.png)
 
 ## Обратная связь
 
