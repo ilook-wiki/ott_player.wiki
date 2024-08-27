@@ -33,7 +33,11 @@
 ### Реквизиты для донатов
 
 Bitcoin: 13saKUbneevkes5PpKR2PQHCo2wQgrotLt
+
 USDT TRC20: TTqhVijh9YMAsRYLHUEVCaSS79ALE2QR2c
+
 TON: UQBS40uAbbgwISfEwKZrmuCn5NWkUGK3XNwFF1VD3IM0FatJ
+
 BTC: 13saKUbneevkes5PpKR2PQHCo2wQgrotLt
+
 Toncoin: UQB0Lth16mbIBnA8y40hC_yGdO70g0JAo-5TqIGdndJ918HC
