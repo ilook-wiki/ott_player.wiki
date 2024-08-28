@@ -34,7 +34,7 @@ To play some playlists in the browser version of the player, you will need to gi
 
 ![](https://raw.githubusercontent.com/ilook-wiki/ott_player/main/images/insec_screen_1_en.png)
 
-2. In the settings window that opens, find the "Unsafe content" item and select the menu item for it: "Allow".
+2. In the settings window that opens, find the "Insecure content" item and select the menu item for it: "Allow".
 
 ![](https://raw.githubusercontent.com/ilook-wiki/ott_player/main/images/insec_screen_2_en.png)
 
