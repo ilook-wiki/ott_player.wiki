@@ -42,9 +42,10 @@ To play some playlists in the browser version of the player, you will need to gi
 
 This problem and its solution are relevant only for the browser version of the player. In some cases, different servers are responsible for transmitting online and saved video content. Therefore, for example, an online stream may be available, but a saved one is no longer available and vice versa. In most cases, changing the Access-Control-Allow-Origin parameter on the playlist provider's side can solve this problem. If you encounter this problem, it is better to write about it to the supplier who provided you with the playlist.
 
+
 ## Обратная связь
 
-### Как связаться с разработчиком)
+### How to contact the developer
 For any questions related to the use of the application, you can contact us by E-mail: [info@ilook.su](mailto:info@ilook.su?subject=iLook%20player) or Skype: [overinet](skype:overinet)
 
 
