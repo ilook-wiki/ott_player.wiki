@@ -8,7 +8,7 @@
 
 The application is available in [Google Play](https://play.google.com/store/apps/details?id=com.overinet.ilook) и [App Store](https://apps.apple.com/us/app/ilook-ott-player/id1547163047). In addition, the browser version of the player has recently been launched, it is available at [https://player.ilook.su](https://player.ilook.su)
 
-### Где взять плейлист
+### Where to get a playlist
 
 If you don't have a playlist to watch yet, I can recommend [this service](https://melord.net/welcome/signup/202ac7a4182fa7bd ). Register, get a link to a playlist with thousands of TV channels, then go back to the app and add the resulting playlist.
 
@@ -43,7 +43,7 @@ To play some playlists in the browser version of the player, you will need to gi
 This problem and its solution are relevant only for the browser version of the player. In some cases, different servers are responsible for transmitting online and saved video content. Therefore, for example, an online stream may be available, but a saved one is no longer available and vice versa. In most cases, changing the Access-Control-Allow-Origin parameter on the playlist provider's side can solve this problem. If you encounter this problem, it is better to write about it to the supplier who provided you with the playlist.
 
 
-## Обратная связь
+## Feedback
 
 ### How to contact the developer
 For any questions related to the use of the application, you can contact us by E-mail: [info@ilook.su](mailto:info@ilook.su?subject=iLook%20player) or Skype: [overinet](skype:overinet)
