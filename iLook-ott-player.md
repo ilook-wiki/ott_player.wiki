@@ -20,7 +20,7 @@
 
 > **ВАЖНО!!!**
 > Если вы добавляете новый плейлист или начинаете использовать установленный ранее плейлист на новом устройстве,
-> обязательно зайдите в [административную панель](https://tv.ilook.su) и проверьте доступность вашего плелийста для всех ваших устройств.
+> обязательно зайдите в [административную панель](https://tv.ilook.su) и проверьте доступность вашего плеqлиста для всех ваших устройств.
 >
 ![](https://raw.githubusercontent.com/ilook-wiki/ott_player/main/images/add_permissions_ru.png)
 
@@ -36,7 +36,7 @@
 
 2. В открывшемся окне настроек найдите пункт "Небезопасный контент" и выберите для него пункт меню: "Разрешить".
 
-![](https://raw.githubusercontent.com/ilook-wiki/ott_player/main/images/insec_screen_1_ru.png)
+![](https://raw.githubusercontent.com/ilook-wiki/ott_player/main/images/insec_screen_2_ru.png)
 
 ### Почему не работает архив передач
 
