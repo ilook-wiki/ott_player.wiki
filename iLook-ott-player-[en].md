@@ -8,6 +8,9 @@
 
 The application is available in [Google Play](https://play.google.com/store/apps/details?id=com.overinet.ilook) и [App Store](https://apps.apple.com/us/app/ilook-ott-player/id1547163047). In addition, the browser version of the player has recently been launched, it is available at [https://player.ilook.su](https://player.ilook.su)
 
+Download the Android version [.apk](https://raw.githubusercontent.com/ilook-wiki/ott_player/main/player/ilook_2_1_5.apk "download") or 
+[.zip](https://raw.githubusercontent.com/ilook-wiki/ott_player/main/player/ilook_2_1_5.apk.zip "download")
+
 ### Where to get a playlist
 
 If you don't have a playlist to watch yet, I can recommend [this service](https://melord.net/welcome/signup/202ac7a4182fa7bd ). Register, get a link to a playlist with thousands of TV channels, then go back to the app and add the resulting playlist.
