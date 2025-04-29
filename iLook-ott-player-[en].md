@@ -8,8 +8,8 @@
 
 The application is available in [Google Play](https://play.google.com/store/apps/details?id=com.overinet.ilook) и [App Store](https://apps.apple.com/us/app/ilook-ott-player/id1547163047). In addition, the browser version of the player has recently been launched, it is available at [https://player.ilook.su](https://player.ilook.su)
 
-Download the Android version [.apk](https://raw.githubusercontent.com/ilook-wiki/ott_player/main/player/ilook_2_1_5.apk "download") or 
-[.zip](https://raw.githubusercontent.com/ilook-wiki/ott_player/main/player/ilook_2_1_5.apk.zip "download")
+Download the Android version [.apk](https://raw.githubusercontent.com/ilook-wiki/ott_player/main/player/ilook_2_1_6.apk "download") or 
+[.zip](https://raw.githubusercontent.com/ilook-wiki/ott_player/main/player/ilook_2_1_6.apk.zip "download")
 
 ### Where to get a playlist
 
