@@ -57,4 +57,4 @@
 
 ### Реквизиты для донатов
 
-[**Boosty:**](https://boosty.to/ilook)
+[**Boosty:** https://boosty.to/ilook](https://boosty.to/ilook)
