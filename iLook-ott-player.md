@@ -57,4 +57,4 @@
 
 ### Реквизиты для донатов
 
-* **LaLa:** 13saKUbneevkes5PpKR2PQHCo2wQt
+[**Boosty:**](https://boosty.to/ilook)
