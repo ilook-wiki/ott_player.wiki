@@ -58,4 +58,4 @@ The Lookout Player app is completely free and its development is based on pure e
 
 ### Details for donations
 
-[**Boosty:**](https://boosty.to/ilook)
+[**Boosty:** https://boosty.to/ilook](https://boosty.to/ilook)
